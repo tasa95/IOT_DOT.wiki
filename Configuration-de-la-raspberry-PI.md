@@ -41,5 +41,9 @@ netword ={
 ```
 
 redémarrer l'interface wi-fi par les commandes
+
 > sudo ifdown wlan0
+
 > sudo ifup wlan0
+
+En cas d'erreur effectuer un reboot de la machine
