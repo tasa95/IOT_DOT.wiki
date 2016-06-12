@@ -30,8 +30,11 @@ Configurer le fichier wpa_supplicant.conf (/etc/wpa_supplicant/wpa_supplicant.co
 
 ``
 country=GB
+
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+
 update_config=1
+
 netword ={
       ssid="MonSSID"
       psk="PASSWORD"
