@@ -25,3 +25,15 @@ Effectuer une recherche des réseaux wi-fi disponible :
 ``
 sudo iwlist wlan0 scan | grep ESSID
 ``
+
+Configurer le fichier wpa_supplicant.conf (/etc/wpa_supplicant/wpa_supplicant.conf) avec votre éditeur de texte préféré de tel sorte que celui-ci se présente de cette façon : 
+
+``
+country=GB
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+netword ={
+      ssid="MonSSID"
+      psk="PASSWORD"
+}
+``
