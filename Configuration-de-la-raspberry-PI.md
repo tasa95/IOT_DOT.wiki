@@ -28,6 +28,8 @@ Effectuer une recherche des réseaux wi-fi disponible :
 
 Configurer le fichier wpa_supplicant.conf (/etc/wpa_supplicant/wpa_supplicant.conf) avec votre éditeur de texte préféré de tel sorte que celui-ci se présente de cette façon : 
 
+> sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+
 ```bash
 country=GB
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
