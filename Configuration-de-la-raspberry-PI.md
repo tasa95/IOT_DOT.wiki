@@ -1,4 +1,4 @@
-# Configuration de la raspberry PI
+# Configuration de la langue et de l'espace de stockage
 
 en cas de démarrage de l'interface graphique, l'accès au 1er terminal se fait par le raccourci "ctrl + alt + f1"
 Attention : le clavier à l'installation est en qwerty.
