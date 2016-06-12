@@ -1,1 +1,27 @@
-ccc
+# Configuration de la raspberry PI
+
+en cas de démarrage de l'interface graphique, l'accès au 1er terminal se fait par le raccourci "ctrl + alt + f1"
+Attention : le clavier à l'installation est en qwerty.
+en effectuant la commande : 
+
+``
+sudo raspi-config 
+``
+
+Vous avez accès au menu de configuration de la raspberry PI.
+* Faites expand filesystem pour étendre l'actuel partition de la distribution linux à la totalité de l'espace de votre carte SD.
+* Pour configurer le clavier aller dans Internationalisation Option.
+
+Attention :  la modification est effective après avoir redémarrer la Raspberry Pi.
+Pour redémarrer en ligne de commande : 
+
+``
+sudo reboot
+``
+
+## Configuration du wi-fi en ligne de commande
+Effectuer une recherche des réseaux wi-fi disponible : 
+
+``
+sudo iwlist wlan0 scan | grep ESSID
+``
