@@ -5,7 +5,7 @@ Attention : le clavier à l'installation est en qwerty.
 en effectuant la commande : 
 
 ``
-sudo raspi-config 
+> sudo raspi-config 
 ``
 
 Vous avez accès au menu de configuration de la raspberry PI.
@@ -16,25 +16,22 @@ Attention :  la modification est effective après avoir redémarrer la Raspberry
 Pour redémarrer en ligne de commande : 
 
 ``
-sudo reboot
+> sudo reboot
 ``
 
 ## Configuration du wi-fi en ligne de commande
 Effectuer une recherche des réseaux wi-fi disponible : 
 
 ``
-sudo iwlist wlan0 scan | grep ESSID
+> sudo iwlist wlan0 scan | grep ESSID
 ``
 
 Configurer le fichier wpa_supplicant.conf (/etc/wpa_supplicant/wpa_supplicant.conf) avec votre éditeur de texte préféré de tel sorte que celui-ci se présente de cette façon : 
 
 ``
 country=GB
-
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-
 update_config=1
-
 netword ={
       ssid="MonSSID"
       psk="PASSWORD"
