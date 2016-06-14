@@ -20,3 +20,5 @@ Dans le dossier du projet (IOT_DOT) ,copiez le fichier autostart dans le dossier
 
 Redémarrez la raspberrie pi
 > sudo reboot
+
+Si vous voullez modifier l'url de départ de chromium, modifiez les urls dans le fichier /home/pi/.config/lxsession/LXDE-pi/autostart
